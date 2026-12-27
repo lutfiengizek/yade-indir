@@ -1,0 +1,6 @@
+:root{color-scheme:light dark;--zemin:light-dark(#fff,#1a1f24);--cerceve:light-dark(#f0f3f6,#23292f);--yazi:light-dark(#171c22,#edf1f5);--ikincil:light-dark(#525d69,#a9b4bf);--kenar:light-dark(#7c8894,#7e8a96)}
+*{box-sizing:border-box}body{margin:0;background:var(--zemin);color:var(--yazi);font:17px/1.6 "Atkinson Hyperlegible Next","Segoe UI",system-ui,sans-serif}
+header,main,footer{max-width:760px;margin:auto;padding:24px 20px}header{display:flex;gap:12px;align-items:center;font-weight:700;font-size:22px}header a{color:inherit;text-decoration:none}
+h1{font-size:clamp(30px,6vw,42px);line-height:1.12;margin:24px 0 16px;text-wrap:balance}h2{font-size:22px;margin:36px 0 8px}p,li{max-width:66ch}a{color:inherit;text-underline-offset:3px}
+.dugme{display:inline-block;background:#ffd21f;color:#171c22;font-weight:700;padding:12px 22px;border-radius:8px;text-decoration:none}.not{background:var(--cerceve);padding:16px 20px;border-radius:8px}
+footer{color:var(--ikincil);font-size:15px;border-top:1px solid var(--cerceve);margin-top:40px}:focus-visible{outline:3px solid var(--kenar);outline-offset:3px}
